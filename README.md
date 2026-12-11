@@ -47,3 +47,9 @@ MAKEFUN_OUTPUT_DIR=/tmp/mf-out python3 main.py
 - Competition: Sauvage at Home: One DIY Recipe
 - Reward: $2 total across the top 10 places
 - Deadline: 2026-12-11 14:10 CST
+
+## Notes
+
+- Bergamot oil is phototoxic: don't apply the undiluted concentrate to skin before sun exposure, and keep the 20% dilution as the finished strength.
+- Sichuan pepper oil is potent and tingly, so 4 drops is the ceiling for this 10 ml batch; adding more will overpower the lavender rather than freshen it.
+- Maceration is not optional: the ambroxan and vanilla need the full 14 days to round off the sharp bergamot top, so a same-day batch will smell thin and citrus-only.
